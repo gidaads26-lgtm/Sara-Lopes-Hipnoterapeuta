@@ -57,10 +57,10 @@ def og():
     d.rectangle([0, 0, 360, H], fill=(231, 221, 208))
 
     # foto central (rosto no meio: a miniatura quadrada do WhatsApp corta o centro)
-    foto = Image.open(os.path.join(AQUI, "fotos", "original-hero-oculos.png")).convert("RGB")
+    foto = Image.open(os.path.join(AQUI, "fotos", "original-hero-queixo-2.png")).convert("RGB")
     fw, fh = 440, 540
     # recorte em volta do rosto
-    cx, cy = 715, 380
+    cx, cy = 705, 330
     escala = 1.15
     cw, ch = int(fw * escala), int(fh * escala)
     box = (cx - cw // 2, max(0, cy - ch // 2 - 40), cx + cw // 2, max(0, cy - ch // 2 - 40) + ch)
