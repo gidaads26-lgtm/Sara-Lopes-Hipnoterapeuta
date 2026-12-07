@@ -250,13 +250,15 @@ h3 { font-size: 1.75rem; line-height: 1.2; }
 .hero-acao { grid-area: acao; align-self: start; padding-top: 2rem; }
 .hero-foto { grid-area: foto; align-self: center; margin-right: 22px; }
 .hero-foto .ph { aspect-ratio: 4 / 4.6; }
-.hero-foto img { object-position: 52% 22%; }
+.hero-foto img { object-position: 52% 40%; }
 
 /* moldura das fotos da Sara: foto limpa, bloco de linho deslocado e um ramo */
 .moldura { position: relative; isolation: isolate; }
 .moldura .ph { border-radius: 22px; box-shadow: 0 24px 50px -34px rgba(47, 43, 39, .45); }
 .moldura::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 22px; background: var(--salvia-clara); transform: translate(var(--mx, 22px), var(--my, 22px)); }
 .moldura--esq { --mx: -22px; margin-left: 22px; }
+.moldura--cheia::before { display: none; }
+.hero-foto.moldura--cheia { margin-right: 0; }
 .ramo-moldura { z-index: 2; width: clamp(90px, 9vw, 130px); color: #CDBEAA; left: -58px; bottom: -34px; }
 .moldura--esq .ramo-moldura { left: auto; right: -54px; bottom: auto; top: -30px; transform-origin: 50% 0; }
 .motion .moldura::before { opacity: 0; transform: translate(0, 0); transition: opacity .9s var(--ease) .5s, transform 1.3s var(--ease) .5s; }
@@ -481,15 +483,15 @@ h3 { font-size: 1.75rem; line-height: 1.2; }
 
   .hero-grade { display: flex; flex-direction: column; padding: 2.25rem 0 3rem; }
   .hero-txt { order: 1; text-align: center; }
-  .hero-titulo { font-size: clamp(2.45rem, 1.3rem + 6.4vw, 3rem); max-width: 13ch; margin-inline: auto; }
+  .hero-titulo { font-size: clamp(2.3rem, 1.25rem + 5.2vw, 2.85rem); line-height: 1.08; max-width: none; margin-inline: auto; text-wrap: balance; }
   .hero-sub { margin: 1.1rem auto 0; font-size: 1.09375rem; }
-  .hero-foto { order: 2; margin: 2rem 16px 0 0; --mx: 14px; --my: 14px; }
+  .hero-foto { order: 2; margin: 2rem 0 0; }
   .hero-foto .ph { aspect-ratio: 4 / 4.3; }
   .moldura .ph, .moldura::before { border-radius: 18px; }
   .ramo-moldura { width: 78px; left: -26px; bottom: -26px; }
   .moldura--esq { --mx: -14px; --my: 14px; margin-left: 16px; }
   .moldura--esq .ramo-moldura { right: -24px; top: -22px; }
-  .hero-foto img { object-position: 52% 18%; }
+  .hero-foto img { object-position: 52% 40%; }
   .hero-acao { order: 3; padding-top: 2.25rem; text-align: center; }
   .hero-acao .btn { width: 100%; max-width: 420px; }
 
@@ -612,10 +614,9 @@ h3 { font-size: 1.75rem; line-height: 1.2; }
         <h1 class="hero-titulo" data-palavras>Por que a mesma história insiste em <em>voltar</em> para a sua vida?</h1>
         <p class="hero-sub">Constelação, hipnose, reiki e radiestesia para enxergar de onde vem o bloqueio e abrir espaço para um jeito novo de se relacionar.</p>
       </div>
-      <div class="hero-foto moldura">
-        <div class="ramo ramo-moldura" aria-hidden="true" style="--rot:10deg" data-base="10"><svg viewBox="0 0 100 200"><use href="#i-ramo"/></svg></div>
+      <div class="hero-foto moldura moldura--cheia">
         <figure class="ph">
-          <img src="{{IMG_HERO}}" alt="{{NOME}} sorrindo, com a mão apoiada no queixo, no consultório" width="1000" height="558" fetchpriority="high">
+          <img src="{{IMG_HERO}}" alt="{{NOME}} sorrindo, de óculos, sentada à mesa no consultório" width="1000" height="558" fetchpriority="high">
         </figure>
       </div>
       <div class="hero-acao">

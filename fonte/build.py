@@ -51,7 +51,7 @@ LONGITUDE = -47.7871828
 
 # Endereço final do site (sem barra no fim). Troque quando o domínio existir.
 DOMINIO = "https://sara-lopes-hipnoterapeuta.vercel.app"
-OG_VERSAO = 4   # aumente a cada troca da imagem de compartilhamento
+OG_VERSAO = 5   # aumente a cada troca da imagem de compartilhamento
 
 # Formação: deixe a lista vazia até ter os dados. Cada item vira uma linha
 # na seção "Quem sou eu". Exemplo:
@@ -72,7 +72,7 @@ DEPOIMENTOS = [
 ]
 
 FOTOS = {
-    "hero": "hero.jpg",        # retrato com a mão no queixo
+    "hero": "hero.jpg",        # retrato de óculos, sentada à mesa
     "sobre": "sobre.jpg",      # Quem sou eu (vertical)
     "local": "local.jpg",      # sala do consultório
     "sala2": "sala2.jpg",      # sala com o armário azul
