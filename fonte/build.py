@@ -58,12 +58,18 @@ OG_VERSAO = 4   # aumente a cada troca da imagem de compartilhamento
 #   FORMACAO = ["Constelação Sistêmica pelo Instituto X", "Hipnose Clínica pela Escola Y"]
 FORMACAO = []
 
-# Depoimentos reais e autorizados (até 3). Lista vazia = seção escondida.
-# "foto" é opcional: nome de um arquivo em fotos/ (ex.: "dep-ana.jpg").
-# Sem foto, aparece um círculo com a inicial.
-# Exemplo:
-#   {"nome": "Ana P.", "tema": "Relacionamentos", "texto": "...", "foto": ""},
-DEPOIMENTOS = []
+# Depoimentos reais (até 3). Lista vazia = seção escondida.
+# Os atuais foram copiados das avaliações públicas do perfil da Sara no Google
+# (texto como a pessoa escreveu, sem os emojis). "foto" é opcional: nome de um
+# arquivo em fotos/. Sem foto, aparece um círculo com a inicial.
+DEPOIMENTOS = [
+    {"nome": "Tatiana A.", "tema": "Avaliação no Google", "nota": 5,
+     "texto": "A Sara é incrível. Existe uma Tatiana antes e outra muito melhor depois de conhecer a Sara. Só gratidão!"},
+    {"nome": "Fernanda R.", "tema": "Avaliação no Google", "nota": 5,
+     "texto": "Sara é uma excelente profissional. Empática e ética. Além de ser muito acolhedora, humana e sensível. Recomendo a todos!"},
+    {"nome": "Maryalda P.", "tema": "Avaliação no Google", "nota": 5,
+     "texto": "A Sara é uma profissional excelente, muito sensível e acolhedora!! Super indico seu atendimento!!"},
+]
 
 FOTOS = {
     "hero": "hero.jpg",        # retrato com a mão no queixo
@@ -113,8 +119,15 @@ def bloco_depoimentos():
             avatar = f'<img class="dep-foto" src="{data_uri(d["foto"])}" alt="Foto de {esc(d["nome"])}" width="56" height="56" >'
         else:
             avatar = f'<span class="dep-inicial" aria-hidden="true">{esc(d["nome"][:1].upper())}</span>'
+        nota = int(d.get("nota") or 0)
+        estrelas = ""
+        if nota:
+            estrelas = (f'<span class="dep-nota" role="img" aria-label="Nota {nota} de 5">'
+                        + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg>' * nota
+                        + '</span>')
         cards.append(
             f'''<figure class="dep-card" data-reveal="item" style="--i:{i}">
+          {estrelas}
           <blockquote><p>{esc(d["texto"])}</p></blockquote>
           <figcaption>{avatar}<span><strong>{esc(d["nome"])}</strong><small>{esc(d.get("tema",""))}</small></span></figcaption>
         </figure>'''
@@ -122,11 +135,13 @@ def bloco_depoimentos():
     return f'''
   <section class="secao depoimentos" id="depoimentos" aria-labelledby="t-depoimentos">
     <div class="wrap">
+      <span class="ornamento" data-reveal="linha" aria-hidden="true"></span>
       <h2 class="titulo centro" id="t-depoimentos" data-palavras>Quem passou por aqui</h2>
-      <p class="lead centro" data-reveal="fade">Relatos compartilhados com autorização. Cada pessoa vive o processo de um jeito, e nenhum relato é garantia de resultado.</p>
+      <p class="lead centro" data-reveal="fade">Avaliações deixadas no perfil da Sara no Google. Cada pessoa vive o processo de um jeito, e nenhum relato é garantia de resultado.</p>
       <div class="dep-grade dep-{len(deps)}">
         {"".join(cards)}
       </div>
+      <p class="centro dep-mais" data-reveal="fade"><a class="link-sub" href="{esc(GOOGLE_NEGOCIO)}" data-g target="_blank" rel="noopener">Ver todas as avaliações no Google</a></p>
     </div>
   </section>'''
 

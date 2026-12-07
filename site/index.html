@@ -393,6 +393,9 @@ h3 { font-size: 1.75rem; line-height: 1.2; }
 .dep-grade.dep-1 { max-width: 640px; margin-inline: auto; }
 .dep-card { margin: 0; display: grid; gap: 1.25rem; text-align: center; justify-items: center; }
 .dep-card blockquote { margin: 0; font-family: var(--serif); font-size: 1.3rem; line-height: 1.45; color: var(--tinta); }
+.dep-nota { display: inline-flex; gap: .2rem; color: var(--terra-clara); }
+.dep-nota svg { width: 1rem; height: 1rem; fill: currentColor; }
+.dep-mais { margin: 2.75rem 0 0; }
 .dep-card blockquote::before { content: "“"; display: block; font-size: 3rem; line-height: .8; color: var(--terra-clara); }
 .dep-card figcaption { display: flex; align-items: center; gap: .9rem; }
 .dep-card figcaption span { display: grid; line-height: 1.3; text-align: left; }
@@ -836,6 +839,29 @@ h3 { font-size: 1.75rem; line-height: 1.2; }
     </div>
   </section>
 
+  <section class="secao depoimentos" id="depoimentos" aria-labelledby="t-depoimentos">
+    <div class="wrap">
+      <span class="ornamento" data-reveal="linha" aria-hidden="true"></span>
+      <h2 class="titulo centro" id="t-depoimentos" data-palavras>Quem passou por aqui</h2>
+      <p class="lead centro" data-reveal="fade">Avaliações deixadas no perfil da Sara no Google. Cada pessoa vive o processo de um jeito, e nenhum relato é garantia de resultado.</p>
+      <div class="dep-grade dep-3">
+        <figure class="dep-card" data-reveal="item" style="--i:0">
+          <span class="dep-nota" role="img" aria-label="Nota 5 de 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg></span>
+          <blockquote><p>A Sara é incrível. Existe uma Tatiana antes e outra muito melhor depois de conhecer a Sara. Só gratidão!</p></blockquote>
+          <figcaption><span class="dep-inicial" aria-hidden="true">T</span><span><strong>Tatiana A.</strong><small>Avaliação no Google</small></span></figcaption>
+        </figure><figure class="dep-card" data-reveal="item" style="--i:1">
+          <span class="dep-nota" role="img" aria-label="Nota 5 de 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg></span>
+          <blockquote><p>Sara é uma excelente profissional. Empática e ética. Além de ser muito acolhedora, humana e sensível. Recomendo a todos!</p></blockquote>
+          <figcaption><span class="dep-inicial" aria-hidden="true">F</span><span><strong>Fernanda R.</strong><small>Avaliação no Google</small></span></figcaption>
+        </figure><figure class="dep-card" data-reveal="item" style="--i:2">
+          <span class="dep-nota" role="img" aria-label="Nota 5 de 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg></span>
+          <blockquote><p>A Sara é uma profissional excelente, muito sensível e acolhedora!! Super indico seu atendimento!!</p></blockquote>
+          <figcaption><span class="dep-inicial" aria-hidden="true">M</span><span><strong>Maryalda P.</strong><small>Avaliação no Google</small></span></figcaption>
+        </figure>
+      </div>
+      <p class="centro dep-mais" data-reveal="fade"><a class="link-sub" href="https://www.google.com/maps/place/Constela%C3%A7%C3%A3o+Sist%C3%AAmica,+Hipnose+Terap%C3%AAutica-+Sara+Lopes/@-21.2154573,-47.7871828,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9b96d96c175d1:0xbab65631fc387373!8m2!3d-21.2154573!4d-47.7871828!16s%2Fg%2F11mlgp408k" data-g target="_blank" rel="noopener">Ver todas as avaliações no Google</a></p>
+    </div>
+  </section>
   <!-- SOBRE -->
   <section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
     <figure class="ph esmaece esmaece-dir sobre-foto" data-reveal="foto">
