@@ -8,7 +8,8 @@ Site de uma página da Sara Lopes (Constelação Sistêmica e Hipnose Terapêuti
 - `fonte/`: é onde se edita.
   - `template.html`: layout, estilos, efeitos e textos.
   - `build.py`: dados da profissional, formação, depoimentos, domínio e fotos.
-  - `gerar_imagens.py`: gera a imagem de compartilhamento e os ícones.
+  - `gerar_imagens.py`: copia a imagem de compartilhamento e os ícones para `site/`.
+  - `og/compartilhamento.html`: a arte da prévia do WhatsApp (1200×630). Depois de editar, rode `python3 gerar_og.py` (precisa de Playwright e Chrome) e em seguida o `build.py`.
   - `fotos/`: fotos usadas no site e os originais (`original-*.png`).
 - `vercel.json`: publica a pasta `site/` na Vercel, sem etapa de build.
 - `fonte/logo-sara.svg`: a logo em vetor, nas cores do site.
@@ -36,7 +37,7 @@ O projeto já está pronto: o `vercel.json` publica a pasta `site/` como site es
 
 1. Na Vercel, clique em **Add New > Project** e importe o repositório `Sara-Lopes-Hipnoterapeuta`.
 2. Deixe **Framework Preset** como **Other** e não mude mais nada. Clique em **Deploy**.
-3. Depois do deploy, confira o endereço que a Vercel deu ao projeto. O `build.py` já está com `https://sara-lopes-hipnoterapeuta.vercel.app`. Se o endereço for outro (ou quando ligar um domínio próprio), troque `DOMINIO` no `build.py`, rode `python3 build.py`, faça o commit e o push: a Vercel publica sozinha a cada push.
+3. Depois do deploy, confira o endereço que a Vercel deu ao projeto. O `build.py` já está com o domínio próprio, `https://www.saralopeshipnoterapeuta.com.br`. Se o endereço for outro (ou quando ligar um domínio próprio), troque `DOMINIO` no `build.py`, rode `python3 build.py`, faça o commit e o push: a Vercel publica sozinha a cada push.
 4. Abra o site publicado, veja o código da página e confira que `og:image` aponta para o domínio certo.
 5. O WhatsApp guarda a prévia em cache: a cada troca da imagem de compartilhamento, aumente `OG_VERSAO` no `build.py`. Para testar, mande o link com `?v=` e o número atual no fim.
 

@@ -50,8 +50,8 @@ LATITUDE = -21.2154573
 LONGITUDE = -47.7871828
 
 # Endereço final do site (sem barra no fim). Troque quando o domínio existir.
-DOMINIO = "https://sara-lopes-hipnoterapeuta.vercel.app"
-OG_VERSAO = 7   # aumente a cada troca da imagem de compartilhamento
+DOMINIO = "https://www.saralopeshipnoterapeuta.com.br"
+OG_VERSAO = 8   # aumente a cada troca da imagem de compartilhamento
 
 # Formação: deixe a lista vazia até ter os dados. Cada item vira uma linha
 # na seção "Quem sou eu". Exemplo:

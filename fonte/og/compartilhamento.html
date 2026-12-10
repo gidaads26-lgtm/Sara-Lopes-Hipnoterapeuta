@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Arte de compartilhamento (1200x630). Edite aqui e rode: python3 gerar_og.py -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; background: #F7F3EE; font-family: "Inter", sans-serif; color: #2F2B27; }
+  .faixa { position: absolute; inset: 0 auto 0 0; width: 330px; background: #EDE4D8; }
+  .ramo { position: absolute; width: 150px; left: -18px; bottom: -22px; transform: rotate(14deg); fill: none; stroke: #D6C7B3; stroke-width: 1.5; stroke-linecap: round; }
+  .ramo2 { width: 118px; left: auto; right: -48px; top: -48px; bottom: auto; transform: rotate(200deg); }
+  .marca { position: absolute; left: 52px; top: 96px; width: 240px; }
+  .logo { width: 104px; overflow: visible; }
+  .logo .lt-petala path, .logo .lt-figura path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 22; }
+  .logo .lt-petala path { stroke: #4B5A48; } .logo .lt-figura path { stroke: #8E5639; } .logo .lt-brilho { fill: #C9987C; }
+  .nome { margin-top: 26px; font-family: "Crimson Text", serif; font-size: 58px; line-height: .98; font-weight: 400; color: #2F2B27; }
+  .linha { width: 46px; height: 2px; background: #C9987C; margin: 24px 0 20px; }
+  .prof { font-size: 19px; line-height: 1.45; color: #4E4741; }
+  .foto { position: absolute; left: 370px; top: 54px; width: 380px; height: 522px; }
+  .foto::before { content: ""; position: absolute; inset: 0; border-radius: 26px; background: #DCE2D6; transform: translate(18px, 18px); }
+  .foto img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; border-radius: 26px; box-shadow: 0 26px 50px -30px rgba(47,43,39,.5); }
+  .txt { position: absolute; left: 812px; top: 120px; width: 340px; }
+  .frase { font-family: "Crimson Text", serif; font-style: italic; font-size: 50px; line-height: 1.05; color: #4B5A48; }
+  .cidade { margin-top: 26px; font-size: 20px; line-height: 1.5; color: #4E4741; }
+  .selo { display: inline-flex; align-items: center; gap: 10px; margin-top: 30px; padding: 15px 22px; background: #62735E; color: #fff; border-radius: 3px; font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  .selo svg { width: 20px; height: 20px; fill: #fff; }
+  .site { margin-top: 22px; font-size: 16px; color: #6B625A; letter-spacing: .02em; }
+</style></head>
+<body>
+  <div class="faixa"><svg class="ramo" viewBox="0 0 100 200"><path d="M52 198C50 160 53 110 47 12"/><path d="M51 172C34 168 22 154 19 138C35 140 47 153 51 172Z"/><path d="M51 150C68 146 80 132 83 116C67 118 55 131 51 150Z"/><path d="M50 124C33 120 22 106 20 90C36 92 47 105 50 124Z"/><path d="M49 98C66 94 77 80 80 64C64 66 52 79 49 98Z"/><path d="M48 72C32 68 22 55 21 40C36 42 46 54 48 72Z"/><path d="M48 48C62 44 71 33 73 20C60 22 50 32 48 48Z"/><path d="M47 14C43 8 44 3 47 0C50 3 51 8 47 14Z"/></svg></div>
+  <svg class="ramo ramo2" viewBox="0 0 100 200"><path d="M52 198C50 160 53 110 47 12"/><path d="M51 172C34 168 22 154 19 138C35 140 47 153 51 172Z"/><path d="M51 150C68 146 80 132 83 116C67 118 55 131 51 150Z"/><path d="M50 124C33 120 22 106 20 90C36 92 47 105 50 124Z"/><path d="M49 98C66 94 77 80 80 64C64 66 52 79 49 98Z"/><path d="M48 72C32 68 22 55 21 40C36 42 46 54 48 72Z"/><path d="M48 48C62 44 71 33 73 20C60 22 50 32 48 48Z"/><path d="M47 14C43 8 44 3 47 0C50 3 51 8 47 14Z"/></svg>
+  <div class="marca">
+    <svg class="logo" viewBox="0 0 1140 740"><g class="lt-petala"><path d="M410 410C400 250 470 110 588 15C700 110 740 250 725 400"/><path d="M430 175C405 145 365 120 320 110C312 140 315 190 330 240"/><path d="M712 178C737 145 777 120 822 110C830 140 827 190 812 240"/><path d="M380 285C300 240 200 230 120 235C170 300 200 400 290 455"/><path d="M765 285C845 240 940 230 1022 237C970 300 940 400 855 455"/><path d="M180 405C140 410 100 425 70 440C110 470 140 490 165 495"/><path d="M960 405C1000 410 1040 425 1072 440C1035 470 1000 490 975 495"/><path d="M345 458C250 470 160 520 100 555C170 600 250 640 320 650"/><path d="M800 458C890 470 980 520 1045 555C975 600 900 640 830 650"/></g><g class="lt-figura"><path d="M565 330C540 260 540 185 585 185C630 185 625 250 600 310C575 370 560 430 570 515"/><path d="M530 350C505 410 470 465 420 470"/><path d="M632 350C655 410 690 460 735 465"/><path d="M580 540C540 510 470 495 420 505C385 515 385 570 440 575C490 580 540 560 580 540C620 520 690 500 730 515C760 528 755 575 700 580C650 585 615 560 580 540Z"/></g><g class="lt-brilho"><path d="M430 34L435 47L448 52L435 57L430 70L425 57L412 52L425 47Z"/><path d="M920 134L925 147L938 152L925 157L920 170L915 157L902 152L915 147Z"/><path d="M95 307L100 320L113 325L100 330L95 343L90 330L77 325L90 320Z"/><path d="M1065 327L1070 340L1083 345L1070 350L1065 363L1060 350L1047 345L1060 340Z"/><circle cx="712" cy="45" r="8"/><circle cx="230" cy="155" r="8"/><circle cx="58" cy="510" r="7"/><circle cx="95" cy="652" r="8"/><circle cx="455" cy="697" r="7"/><circle cx="680" cy="697" r="7"/><circle cx="1022" cy="655" r="8"/><circle cx="1077" cy="507" r="7"/></g></svg>
+    <h1 class="nome">Sara<br>Lopes</h1>
+    <div class="linha"></div>
+    <p class="prof">Constelação Sistêmica<br>e Hipnose Terapêutica</p>
+  </div>
+  <div class="foto"><img src="../fotos/original-hero-poltrona.png" alt=""></div>
+  <div class="txt">
+    <p class="frase">Sabedoria para liberar bloqueios</p>
+    <p class="cidade">Ribeirão Preto/SP<br>e online</p>
+    <span class="selo"><svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.12-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>Agende pelo WhatsApp</span>
+    <p class="site">saralopeshipnoterapeuta.com.br</p>
+  </div>
+</body></html>

@@ -130,8 +130,18 @@ def icones():
             icone(tam, nome)
 
 
+def og_final():
+    """Usa a arte feita em og/compartilhamento.html (og/og-image.jpg) se existir."""
+    import shutil
+    pronta = os.path.join(AQUI, "og", "og-image.jpg")
+    if os.path.exists(pronta):
+        shutil.copy(pronta, os.path.join(SAIDA, "og-image.jpg"))
+    else:
+        og()
+
+
 if __name__ == "__main__":
     os.makedirs(SAIDA, exist_ok=True)
-    og()
+    og_final()
     icones()
     print("og-image.jpg, apple-touch-icon.png e favicon-32.png gerados")
